@@ -1,0 +1,14 @@
+.country{
+  border: 2px solid blue;
+  margin: 20px;
+  padding: 20px;
+}
+
+.country-visited{
+  background-color: violet;
+}
+
+.visited-flags-container{
+  width: 150px;
+  margin-right: 30px;
+}
